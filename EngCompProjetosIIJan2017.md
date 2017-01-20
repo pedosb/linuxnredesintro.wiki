@@ -21,3 +21,5 @@ Nesse sentido vejo as tarefas como follow up:
     Dica: você pode usar a função [`gethostbyname`](https://linux.die.net/man/3/gethostbyname)
 8. Receber a URL HTTP da imagem como argumento para seu programa, no `argc` e `argv` da `main`.
     Dica: você vai precisar fazer um parse na string recebida e separar o `host` para pegar o IP e o `path` para a imagem https://en.wikipedia.org/wiki/Uniform_Resource_Locator
+
+Tenho as soluções, quem quiser pode me escrever com sua proposta (ou fazer um pull request) que eu mostro a solução.
