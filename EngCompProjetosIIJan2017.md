@@ -2,16 +2,16 @@ Pessoal corrigi o código e o disponibilizei em: https://github.com/pedosb/linux
 
 O problema era realmente que assumimos que função `ssize_t read(int fd, void *buf, size_t count);` estava lendo exatamente `count` bytes, mas não era o caso e foi necessário checar o quantidade de bytes lidos.
 
-Nesse sentido vejo 6 tarefas como follow up:
+Nesse sentido vejo as tarefas como follow up:
 
-# Tarefas básicas
+## Tarefas básicas
 
 1. Rodar o código e ver se funciona no seu ambiente.
 2. Documentar o código com comentário linha a linha, comentários devem dizer o porque e não o que se está fazendo.
 3. Melhorar o código para verificar o retorno das funções e informar o usuário se algum erro impedir o programa de continuar (por exemplo não conseguir abrir o socket ou o arquivo).
 4. Responder o porque da função `read` não ler exatamente a quantidade de bytes informada em `count`.
 
-# Tarefas avançadas
+## Tarefas avançadas
 
 5. Expandir o código para que possa ser feito download de uma imagem de tamanho arbitrário.
     Dica: você vai precisar ler o cabeçalho `Content-Length` da resposta do servidor https://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.13
