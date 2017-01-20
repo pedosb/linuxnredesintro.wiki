@@ -22,4 +22,6 @@ Nesse sentido vejo as tarefas como follow up:
 8. Receber a URL HTTP da imagem como argumento para seu programa, no `argc` e `argv` da `main`.
     Dica: você vai precisar fazer um parse na string recebida e separar o `host` para pegar o IP e o `path` para a imagem https://en.wikipedia.org/wiki/Uniform_Resource_Locator
 
+# Soluções
+
 Tenho as soluções, quem quiser pode me escrever com sua proposta (ou fazer um pull request) que eu mostro a solução.
